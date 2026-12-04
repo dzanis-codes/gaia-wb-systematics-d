@@ -18,7 +18,7 @@ orbit shape, not velocity scale.
 
 * **Choice of prior barely moves the contrast.** The published priors are Hwang et al. 2022's fit and table, the
   constants 1.0, 1.32 and 1.47, Banik et al.'s γ ≈ 2, and the saturating law used in the companion mock. They change
-  the Newtonian expectation of δ_med(low−mid) by **≤ 0.004** relative to one another (≤ 0.003 with companions
+  the Newtonian expectation of δ_med(low−mid) by **≤ 0.005** relative to one another (≤ 0.003 with companions
   modelled), at most 6% of the yardstick. A uniform distribution (α = 0), which no camp uses, gives −0.006 to −0.008.
 * **It does move the absolute level.** One unit of α moves each bin's log median v~ by −0.018 to −0.030 dex. Banik
   et al.'s flat-prior γ ≈ 2 against Hwang's α ≈ 1.3 is therefore −0.013 to −0.024 dex per bin, 17–31% of the
@@ -33,7 +33,7 @@ orbit shape, not velocity scale.
     Δα = 0.00 to −0.43 (± 0.22–0.36) and the contrast effect is +0.001 to +0.009 (± 0.006–0.007), consistent with
     zero.
 * **Budget entry for (b) on this contrast:**
-  * choice among published priors: ≤ 0.004;
+  * choice among published priors: ≤ 0.005;
   * a separation-dependent eccentricity difference between the bins, as measured: 0 to +0.013. This entry is not
     robust; the robust upper end is about +0.009.
   * In all cases it is ≤ 17% of the yardstick (0.013 / 0.078).
