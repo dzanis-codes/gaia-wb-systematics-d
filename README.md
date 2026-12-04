@@ -6,7 +6,8 @@ catalogue (Zenodo 4435257) under both the Chae 2023 and the Banik et al. 2024 sa
 conventions, relevant to systematic (e), is included.
 
 It was written for SciNet problem c0630402. It quantifies systematics and makes **no claim about MOND or Newtonian
-gravity**.
+gravity**. The combined budget reports offsets of the data from a Newtonian template only; no expectation under any
+other gravity law is computed, so they are not a test between laws.
 
 * Results, numbers and caveats: [RESULTS.md](RESULTS.md)
 * Follow-up on the v~-uncertainty cut (noise vs selection): [RESULTS_noise.md](RESULTS_noise.md)
@@ -14,8 +15,9 @@ gravity**.
 * Systematic (b), the eccentricity prior (sensitivity, camps' priors, psi-angle measurement): [RESULTS_ecc.md](RESULTS_ecc.md)
 * Systematic (c), projection and line-of-sight effects (exact geometry, data-side RV correction, forward model): [RESULTS_perspective.md](RESULTS_perspective.md)
 * Systematic (e), sample cuts (threshold scans and the Chae-like -> Banik-like path, data vs. the expected selection effect): [RESULTS_cuts.md](RESULTS_cuts.md)
+* Combined budget (all systematics in one forward model; offset of the data from the Newtonian template per sample convention and template choice, no test between gravity laws): [RESULTS_budget.md](RESULTS_budget.md)
 * Figures: `results/fig1_budget.png`, `results/fig2_vtilde_low_bin.png`, `results/fig3_bridge.png`,
-  `results/fig4_sigma_cut_noise.png`, `results/fig5_companions.png`, `results/fig6_eccentricity.png`, `results/fig7_perspective.png` and `results/fig8_cuts.png`
+  `results/fig4_sigma_cut_noise.png`, `results/fig5_companions.png`, `results/fig6_eccentricity.png`, `results/fig7_perspective.png`, `results/fig8_cuts.png` and `results/fig9_budget.png`
 
 ## Setup
 

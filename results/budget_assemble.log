@@ -1,0 +1,54 @@
+== Chae-like: data +0.0327+-0.0060   sys terms eccentricity_law 0.0023, companions_fpop 0.0026, pm_error_scale 0.0040, chance_alignments 0.0010, total 0.0054
+   hwang_eq29|bare              exp -0.0017+-0.0011  offset +0.0344+-0.0061 (+5.6s stat)
+   hwang_eq29|noise             exp +0.0220+-0.0010  offset +0.0107+-0.0061 (+1.8s stat)
+   hwang_eq29|+comp             exp +0.0136+-0.0011  offset +0.0191+-0.0061 (+3.1s stat)
+   hwang_eq29|full              exp +0.0252+-0.0010  offset +0.0075+-0.0061 (+1.2s stat)
+   hwang_eq29|full x1.3         exp +0.0292+-0.0012  offset +0.0035+-0.0061 (+0.6s stat)
+   saturating_1.2|full          exp +0.0257+-0.0010  offset +0.0070+-0.0061 (+1.1s stat)
+   const=1.0|full               exp +0.0251+-0.0010  offset +0.0077+-0.0061 (+1.3s stat)
+   const=2.0|full               exp +0.0296+-0.0011  offset +0.0031+-0.0061 (+0.5s stat)
+   hwang_eq29|full f0.4         exp +0.0280+-0.0010  offset +0.0047+-0.0061 (+0.8s stat)
+   hwang_eq29|full f0.8         exp +0.0228+-0.0012  offset +0.0099+-0.0061 (+1.6s stat)
+   hwang_eq29|noise+proj        exp +0.0353+-0.0011  offset -0.0026+-0.0061 (-0.4s stat)
+   HEADLINE offset +0.0075 +- 0.0061 stat +- 0.0054 sys (-0.013 one-sided ecc) -> +0.9 sigma; range -0.0109 .. +0.0130; /yardstick +0.10
+== Chae-like + sigma(v~) cut: data +0.0083+-0.0102   sys terms eccentricity_law 0.0018, companions_fpop 0.0024, pm_error_scale 0.0013, chance_alignments 0.0010, total 0.0034
+   hwang_eq29|bare              exp +0.0005+-0.0017  offset +0.0078+-0.0104 (+0.8s stat)
+   hwang_eq29|noise             exp +0.0021+-0.0015  offset +0.0062+-0.0104 (+0.6s stat)
+   hwang_eq29|+comp             exp -0.0054+-0.0019  offset +0.0137+-0.0104 (+1.3s stat)
+   hwang_eq29|full              exp +0.0068+-0.0016  offset +0.0015+-0.0104 (+0.1s stat)
+   hwang_eq29|full x1.3         exp +0.0081+-0.0016  offset +0.0002+-0.0104 (+0.0s stat)
+   saturating_1.2|full          exp +0.0079+-0.0016  offset +0.0004+-0.0104 (+0.0s stat)
+   const=1.0|full               exp +0.0074+-0.0016  offset +0.0009+-0.0104 (+0.1s stat)
+   const=2.0|full               exp +0.0104+-0.0017  offset -0.0021+-0.0104 (-0.2s stat)
+   hwang_eq29|full f0.4         exp +0.0110+-0.0016  offset -0.0027+-0.0104 (-0.3s stat)
+   hwang_eq29|full f0.8         exp +0.0062+-0.0016  offset +0.0021+-0.0104 (+0.2s stat)
+   hwang_eq29|noise+proj        exp +0.0175+-0.0017  offset -0.0091+-0.0104 (-0.9s stat)
+   HEADLINE offset +0.0015 +- 0.0104 stat +- 0.0034 sys (-0.013 one-sided ecc) -> +0.1 sigma; range -0.0149 .. +0.0049; /yardstick +0.02
+== Banik-like: data +0.0091+-0.0106   sys terms eccentricity_law 0.0016, companions_fpop 0.0052, pm_error_scale 0.0017, chance_alignments 0.0010, total 0.0058
+   hwang_eq29|bare              exp +0.0013+-0.0017  offset +0.0078+-0.0108 (+0.7s stat)
+   hwang_eq29|noise             exp +0.0015+-0.0020  offset +0.0076+-0.0108 (+0.7s stat)
+   hwang_eq29|+comp             exp -0.0073+-0.0021  offset +0.0164+-0.0108 (+1.5s stat)
+   hwang_eq29|full              exp +0.0034+-0.0022  offset +0.0057+-0.0109 (+0.5s stat)
+   hwang_eq29|full x1.3         exp +0.0051+-0.0021  offset +0.0040+-0.0108 (+0.4s stat)
+   saturating_1.2|full          exp +0.0049+-0.0022  offset +0.0042+-0.0109 (+0.4s stat)
+   const=1.0|full               exp +0.0053+-0.0022  offset +0.0038+-0.0109 (+0.4s stat)
+   const=2.0|full               exp +0.0066+-0.0022  offset +0.0025+-0.0109 (+0.2s stat)
+   hwang_eq29|full f0.4         exp +0.0092+-0.0022  offset -0.0001+-0.0109 (-0.0s stat)
+   hwang_eq29|full f0.8         exp -0.0012+-0.0020  offset +0.0103+-0.0108 (+1.0s stat)
+   hwang_eq29|noise+proj        exp +0.0155+-0.0021  offset -0.0065+-0.0108 (-0.6s stat)
+   HEADLINE offset +0.0057 +- 0.0109 stat +- 0.0058 sys (-0.013 one-sided ecc) -> +0.5 sigma; range -0.0131 .. +0.0115; /yardstick +0.07
+path offsets (bare / noise / full):
+   path: Chae-like (R<0.01)                 bare +0.0344+-0.0061  noise +0.0107+-0.0061  full +0.0075+-0.0061  sys 0.0054
+   path: drop R<0.01                        bare +0.0345+-0.0061  noise +0.0091+-0.0061  full +0.0063+-0.0061  sys 0.0057
+   path: add |b|>15                         bare +0.0327+-0.0070  noise +0.0060+-0.0070  full +0.0029+-0.0070  sys 0.0056
+   path: add G<17                           bare +0.0301+-0.0090  noise +0.0148+-0.0090  full +0.0088+-0.0089  sys 0.0063
+   path: add uwe                            bare +0.0294+-0.0095  noise +0.0144+-0.0095  full +0.0074+-0.0095  sys 0.0064
+   path: add ipd<=2                         bare +0.0288+-0.0099  noise +0.0144+-0.0100  full +0.0072+-0.0099  sys 0.0063
+   path: add RV                             bare +0.0272+-0.0129  noise +0.0174+-0.0129  full +0.0127+-0.0129  sys 0.0061
+   path: add sig_vt                         bare +0.0059+-0.0143  noise +0.0047+-0.0143  full -0.0020+-0.0143  sys 0.0048
+   path: add M_tot                          bare +0.0059+-0.0143  noise +0.0047+-0.0143  full -0.0020+-0.0143  sys 0.0048
+   path: add s>2kau                         bare +0.0022+-0.0146  noise +0.0012+-0.0146  full -0.0042+-0.0146  sys 0.0050
+   path: drop PMrel                         bare +0.0069+-0.0141  noise +0.0059+-0.0141  full +0.0014+-0.0142  sys 0.0055
+   path: drop dcons                         bare +0.0067+-0.0141  noise +0.0057+-0.0141  full +0.0011+-0.0142  sys 0.0055
+   path: drop MG4-14                        bare +0.0105+-0.0119  noise +0.0095+-0.0119  full +0.0038+-0.0119  sys 0.0051
+   path: replace d<200 by plx>4             bare +0.0078+-0.0108  noise +0.0076+-0.0108  full +0.0057+-0.0109  sys 0.0058

@@ -1,0 +1,32 @@
+template 41344 pairs
+[48s] realization 4/32
+[93s] realization 8/32
+[137s] realization 12/32
+[181s] realization 16/32
+[225s] realization 20/32
+[267s] realization 24/32
+[311s] realization 28/32
+[356s] realization 32/32
+hwang_eq29|bare              Chae-like -0.0017+-0.0011   Banik-like +0.0013+-0.0017
+hwang_eq29|noise             Chae-like +0.0220+-0.0010   Banik-like +0.0015+-0.0020
+hwang_eq29|+comp             Chae-like +0.0136+-0.0011   Banik-like -0.0073+-0.0021
+hwang_eq29|full              Chae-like +0.0252+-0.0010   Banik-like +0.0034+-0.0022
+hwang_eq29|full x1.3         Chae-like +0.0292+-0.0012   Banik-like +0.0051+-0.0021
+saturating_1.2|bare          Chae-like +0.0007+-0.0011   Banik-like +0.0025+-0.0018
+saturating_1.2|noise         Chae-like +0.0231+-0.0010   Banik-like +0.0024+-0.0019
+saturating_1.2|+comp         Chae-like +0.0143+-0.0010   Banik-like -0.0068+-0.0021
+saturating_1.2|full          Chae-like +0.0257+-0.0010   Banik-like +0.0049+-0.0022
+saturating_1.2|full x1.3     Chae-like +0.0294+-0.0012   Banik-like +0.0056+-0.0021
+const=1.0|bare               Chae-like +0.0005+-0.0011   Banik-like +0.0022+-0.0016
+const=1.0|noise              Chae-like +0.0219+-0.0011   Banik-like +0.0025+-0.0018
+const=1.0|+comp              Chae-like +0.0140+-0.0011   Banik-like -0.0060+-0.0020
+const=1.0|full               Chae-like +0.0251+-0.0010   Banik-like +0.0053+-0.0022
+const=1.0|full x1.3          Chae-like +0.0284+-0.0011   Banik-like +0.0058+-0.0021
+const=2.0|bare               Chae-like +0.0002+-0.0012   Banik-like +0.0022+-0.0020
+const=2.0|noise              Chae-like +0.0269+-0.0010   Banik-like +0.0034+-0.0021
+const=2.0|+comp              Chae-like +0.0174+-0.0011   Banik-like -0.0070+-0.0021
+const=2.0|full               Chae-like +0.0296+-0.0011   Banik-like +0.0066+-0.0022
+const=2.0|full x1.3          Chae-like +0.0340+-0.0012   Banik-like +0.0070+-0.0021
+hwang_eq29|full f0.4         Chae-like +0.0280+-0.0010   Banik-like +0.0092+-0.0022
+hwang_eq29|full f0.8         Chae-like +0.0228+-0.0012   Banik-like -0.0012+-0.0020
+hwang_eq29|noise+proj        Chae-like +0.0353+-0.0011   Banik-like +0.0155+-0.0021
