@@ -206,8 +206,9 @@ def realize(t, core, sig_curve, cfg, rng):
                 bright=bright, theta=t.pairdistance.values * 3600, gbin_tmpl=t.log_gN.values)
 
 
-def observe(R, f_pop, cfg):
-    """Observed (v~, log g_N, M_inf, ruwe1, ruwe2) for a per-pair companion probability f_pop (array or scalar)."""
+def observe(R, f_pop, cfg, return_dmu=False):
+    """Observed (v~, log g_N, M_inf, ruwe1, ruwe2) for a per-pair companion probability f_pop (array or scalar).
+    With return_dmu, the observed relative proper-motion vector (n, 2) [mas/yr] is appended (used by ecc_prior.py)."""
     has = R["u_sys"] < f_pop
     # host split: 40% brighter only, 30% fainter only, 30% both
     br_only, fa_only = R["u_split"] < 0.4, (R["u_split"] >= 0.4) & (R["u_split"] < 0.7)
@@ -229,6 +230,8 @@ def observe(R, f_pop, cfg):
     lg = np.log10(GM_SUN * M_inf / (R["s"] * AU) ** 2)
     rms = np.stack([R["comp"][0]["rms"], R["comp"][1]["rms"]], 1) * host
     ruwe = R["ruwe0"] * np.sqrt(1 + (rms / R["sig_ep"]) ** 2)
+    if return_dmu:
+        return vt, lg, M_inf, ruwe, host, dmu
     return vt, lg, M_inf, ruwe, host
 
 
