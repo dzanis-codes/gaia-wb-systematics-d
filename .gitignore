@@ -2,3 +2,4 @@ data/*.fits.gz
 data/*.npz
 __pycache__/
 SCINET_DRAFT.md
+SCINET_DRAFT_noise.md

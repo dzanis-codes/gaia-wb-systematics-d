@@ -1,0 +1,38 @@
+== noise-matched (random)
+  delta_med(low-mid) total: A minus B             +0.0242 +- 0.0082
+  delta_med(low-mid) noise part: A' minus B       +0.0185 +- 0.0058
+  delta_med(low-mid) intrinsic part: A minus A'   +0.0057 +- 0.0076
+  low: removed med 0.6904  kept+their noise 0.6637  kept 0.5947  -> removed - sim +0.0267+-0.0183;  tail 0.224 vs 0.203 (+0.021+-0.015)  N 1875/2009/1236
+  mid: removed med 0.6469  kept+their noise 0.6263  kept 0.5831  -> removed - sim +0.0206+-0.0111;  tail 0.189 vs 0.169 (+0.020+-0.010)  N 3500/3780/7137
+== noise-matched (matched_M_g_k5)
+  delta_med(low-mid) total: A minus B             +0.0242 +- 0.0084
+  delta_med(low-mid) noise part: A' minus B       +0.0166 +- 0.0080
+  delta_med(low-mid) intrinsic part: A minus A'   +0.0076 +- 0.0086
+  low: removed med 0.6904  kept+their noise 0.6569  kept 0.5947  -> removed - sim +0.0336+-0.0197;  tail 0.224 vs 0.193 (+0.031+-0.015)  N 1875/1963/1236
+  mid: removed med 0.6469  kept+their noise 0.6222  kept 0.5831  -> removed - sim +0.0247+-0.0122;  tail 0.189 vs 0.165 (+0.024+-0.011)  N 3500/3672/7137
+== noise-matched (matched_M_g_k20)
+  delta_med(low-mid) total: A minus B             +0.0242 +- 0.0081
+  delta_med(low-mid) noise part: A' minus B       +0.0176 +- 0.0074
+  delta_med(low-mid) intrinsic part: A minus A'   +0.0067 +- 0.0082
+  low: removed med 0.6904  kept+their noise 0.6589  kept 0.5947  -> removed - sim +0.0315+-0.0195;  tail 0.224 vs 0.192 (+0.032+-0.016)  N 1875/1960/1236
+  mid: removed med 0.6469  kept+their noise 0.6208  kept 0.5831  -> removed - sim +0.0261+-0.0124;  tail 0.189 vs 0.166 (+0.023+-0.011)  N 3500/3690/7137
+== noise-matched (matched_M_g_d_k10)
+  delta_med(low-mid) total: A minus B             +0.0242 +- 0.0080
+  delta_med(low-mid) noise part: A' minus B       +0.0135 +- 0.0095
+  delta_med(low-mid) intrinsic part: A minus A'   +0.0107 +- 0.0103
+  low: removed med 0.6904  kept+their noise 0.6542  kept 0.5947  -> removed - sim +0.0363+-0.0244;  tail 0.224 vs 0.183 (+0.041+-0.017)  N 1875/1976/1236
+  mid: removed med 0.6469  kept+their noise 0.6291  kept 0.5831  -> removed - sim +0.0178+-0.0135;  tail 0.189 vs 0.176 (+0.013+-0.011)  N 3500/3715/7137
+== SIMEX calibration over 20 mocks, f=1.0 (mean bias +- scatter vs truth)
+  A_chae               delta_med obs: +0.0060+-0.0036  lin: +0.0045+-0.0038  quad: +0.0034+-0.0097
+  A_chae               med_low   obs: +0.0190+-0.0056  lin: +0.0094+-0.0060  quad: +0.0051+-0.0131
+  B_chae+sigcut        delta_med obs: +0.0009+-0.0034  lin: -0.0001+-0.0041  quad: -0.0018+-0.0079
+  B_chae+sigcut        med_low   obs: +0.0035+-0.0048  lin: -0.0007+-0.0057  quad: -0.0030+-0.0101
+  A-B_removed_by_cut   delta_med obs: +0.0020+-0.0053  lin: +0.0039+-0.0061  quad: +0.0022+-0.0128
+  A-B_removed_by_cut   med_low   obs: +0.0334+-0.0079  lin: +0.0154+-0.0091  quad: +0.0046+-0.0188
+== SIMEX calibration over 20 mocks, f=1.3 (mean bias +- scatter vs truth)
+  A_chae               delta_med obs: +0.0080+-0.0044  lin: +0.0062+-0.0054  quad: +0.0060+-0.0086
+  A_chae               med_low   obs: +0.0287+-0.0062  lin: +0.0158+-0.0079  quad: +0.0128+-0.0129
+  B_chae+sigcut        delta_med obs: +0.0007+-0.0036  lin: -0.0010+-0.0045  quad: -0.0025+-0.0064
+  B_chae+sigcut        med_low   obs: +0.0051+-0.0046  lin: -0.0020+-0.0058  quad: -0.0042+-0.0076
+  A-B_removed_by_cut   delta_med obs: +0.0015+-0.0068  lin: +0.0039+-0.0076  quad: +0.0055+-0.0177
+  A-B_removed_by_cut   med_low   obs: +0.0512+-0.0098  lin: +0.0276+-0.0121  quad: +0.0181+-0.0249

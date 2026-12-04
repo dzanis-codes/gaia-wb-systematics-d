@@ -9,6 +9,7 @@ It was written for SciNet problem c0630402. It quantifies systematics and makes 
 gravity**.
 
 * Results, numbers and caveats: [RESULTS.md](RESULTS.md)
+* Follow-up on the v~-uncertainty cut (noise vs selection): [RESULTS_noise.md](RESULTS_noise.md)
 * Figures: `results/fig1_budget.png`, `results/fig2_vtilde_low_bin.png` and `results/fig3_bridge.png`
 
 ## Setup
