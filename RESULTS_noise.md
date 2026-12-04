@@ -9,7 +9,7 @@ Throughout, A is the Chae-like sample (R < 0.01) and B is A plus the σ(v~) cut.
 
 ## What the cut removes
 
-See `results/fig4_sigma_cut_noise.png`.
+See `results/fig4_sigma_cut_noise.png`. The numbers below are written by `diag_cut.py` to `results/diag_cut.json`.
 
 * **Which noise drives it.** σ(v~) is set by proper-motion noise. The parallax term is negligible here: its median is
   0.002 in v~ units, against a median PM term of 0.13 in the low bin.
@@ -91,6 +91,7 @@ identified so far on this statistic.
 ## Reproduce
 
 ```
+python diag_cut.py     # what the cut removes (claim 1 numbers)                 -> results/diag_cut.json  (~5 s)
 python vt_noise.py     # SIMEX on the data (f = 1, 1.3) + single-mock check   -> results/vt_noise.json   (~35 s)
 python noise_match.py  # noise-matched decomposition + 20-mock SIMEX calibration -> results/noise_match.json (~3 min)
 python fig_noise.py    # results/fig4_sigma_cut_noise.png
