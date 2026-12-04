@@ -1,0 +1,6 @@
+astropy==8.0.3
+astropy-iers-data==0.2026.11.30.0.36.9
+matplotlib==3.11.2
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1

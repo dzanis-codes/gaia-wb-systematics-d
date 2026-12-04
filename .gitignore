@@ -1,0 +1,4 @@
+data/*.fits.gz
+data/*.npz
+__pycache__/
+SCINET_DRAFT.md
