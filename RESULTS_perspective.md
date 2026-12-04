@@ -162,7 +162,7 @@ finding gives their size, so that the question can be settled from each analysis
 ## Caveats
 
 * **Missing RVs.** About 55% of pairs have no Gaia DR2 RV. Their RVs are drawn from pairs with an RV in the same
-  tangential-speed quintile, which ignores the direction dependence of disc kinematics. The RV part is 0.0015–0.0019
+  tangential-speed quintile, which ignores the direction dependence of disc kinematics. The RV part is 0.0014–0.0020
   of the 0.014 total, and the data-side spread between treatments is 0.0006.
 * **Δz comes from the orbit model.** The line-of-sight term scales with the 3-D separation distribution. The two
   eccentricity laws agree to 0.0004; a different r/s distribution (e.g. different outer-orbit semimajor axis
