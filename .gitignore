@@ -3,3 +3,5 @@ data/*.npz
 __pycache__/
 SCINET_DRAFT.md
 SCINET_DRAFT_noise.md
+SCINET_AMEND_C4_noise.json
+SCINET_DRAFT_companions.md
