@@ -223,6 +223,8 @@ def observe(R, f_pop, cfg, return_dmu=False):
     M_true, M_inf = m_true.sum(1), m_inf.sum(1)
     v_out = R["vtv"] * np.sqrt(GM_SUN * M_true / (R["s"] * AU))[:, None] / 1e3        # km/s
     dmu = v_out / (K_PM * R["d"])[:, None] + cfg["noise_fac"] * R["noise"]
+    if "dmu_add" in R:                                    # extra apparent relative PM, e.g. perspective (perspective_mock.py)
+        dmu = dmu + R["dmu_add"]
     if cfg["kicks"]:
         dmu = dmu + host[:, 0, None] * R["comp"][0]["kick"] - host[:, 1, None] * R["comp"][1]["kick"]
     vp = K_PM * np.hypot(dmu[:, 0], dmu[:, 1]) * R["d"]

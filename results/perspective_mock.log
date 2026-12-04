@@ -1,0 +1,18 @@
+[216s] comp0.6_noise1.0 done
+   hwang_eq29|off         dmed +0.0118  change +0.0000+-0.0000  dlogmed l/m/h +0.0000/+0.0000/+0.0000  d frac(cos>0.9) l/m/h +0.0000/+0.0000/+0.0000
+   hwang_eq29|tan         dmed +0.0154  change +0.0036+-0.0005  dlogmed l/m/h +0.0035/-0.0001/+0.0000  d frac(cos>0.9) l/m/h +0.0011/+0.0004/+0.0001
+   hwang_eq29|same        dmed +0.0172  change +0.0054+-0.0008  dlogmed l/m/h +0.0051/-0.0003/+0.0000  d frac(cos>0.9) l/m/h +0.0030/+0.0005/+0.0000
+   hwang_eq29|full        dmed +0.0254  change +0.0136+-0.0009  dlogmed l/m/h +0.0137/+0.0001/+0.0001  d frac(cos>0.9) l/m/h +0.0033/+0.0007/+0.0000
+   saturating_1.2|off     dmed +0.0122  change +0.0000+-0.0000  dlogmed l/m/h +0.0000/+0.0000/+0.0000  d frac(cos>0.9) l/m/h +0.0000/+0.0000/+0.0000
+   saturating_1.2|tan     dmed +0.0158  change +0.0036+-0.0005  dlogmed l/m/h +0.0036/-0.0000/+0.0000  d frac(cos>0.9) l/m/h +0.0001/+0.0000/-0.0000
+   saturating_1.2|same    dmed +0.0178  change +0.0056+-0.0007  dlogmed l/m/h +0.0054/-0.0003/+0.0000  d frac(cos>0.9) l/m/h +0.0011/+0.0003/+0.0000
+   saturating_1.2|full    dmed +0.0262  change +0.0140+-0.0008  dlogmed l/m/h +0.0141/+0.0001/+0.0001  d frac(cos>0.9) l/m/h +0.0019/+0.0004/-0.0001
+[438s] nocomp_noise1.0 done
+   hwang_eq29|off         dmed +0.0245  change +0.0000+-0.0000  dlogmed l/m/h +0.0000/+0.0000/+0.0000  d frac(cos>0.9) l/m/h +0.0000/+0.0000/+0.0000
+   hwang_eq29|tan         dmed +0.0283  change +0.0037+-0.0005  dlogmed l/m/h +0.0038/+0.0001/-0.0000  d frac(cos>0.9) l/m/h +0.0022/-0.0002/-0.0001
+   hwang_eq29|same        dmed +0.0297  change +0.0051+-0.0004  dlogmed l/m/h +0.0053/+0.0001/-0.0000  d frac(cos>0.9) l/m/h +0.0046/-0.0001/-0.0001
+   hwang_eq29|full        dmed +0.0381  change +0.0135+-0.0007  dlogmed l/m/h +0.0140/+0.0005/+0.0001  d frac(cos>0.9) l/m/h +0.0052/-0.0007/-0.0002
+   saturating_1.2|off     dmed +0.0251  change +0.0000+-0.0000  dlogmed l/m/h +0.0000/+0.0000/+0.0000  d frac(cos>0.9) l/m/h +0.0000/+0.0000/+0.0000
+   saturating_1.2|tan     dmed +0.0288  change +0.0037+-0.0005  dlogmed l/m/h +0.0039/+0.0001/-0.0000  d frac(cos>0.9) l/m/h +0.0026/+0.0000/-0.0001
+   saturating_1.2|same    dmed +0.0303  change +0.0052+-0.0006  dlogmed l/m/h +0.0053/+0.0002/-0.0001  d frac(cos>0.9) l/m/h +0.0049/+0.0001/-0.0001
+   saturating_1.2|full    dmed +0.0388  change +0.0137+-0.0008  dlogmed l/m/h +0.0142/+0.0005/-0.0000  d frac(cos>0.9) l/m/h +0.0050/-0.0001/-0.0002

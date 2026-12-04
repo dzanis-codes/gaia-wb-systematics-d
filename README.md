@@ -1,7 +1,7 @@
 # gaia-wb-systematics-d
 
 A re-runnable, neutral budget for systematics of the Gaia wide-binary gravity test: **(d)** chance alignments and
-other unbound pairs, **(a)** hidden inner companions and **(b)** the eccentricity prior. It is computed on the pinned El-Badry, Rix & Heintz (2021)
+other unbound pairs, **(a)** hidden inner companions, **(b)** the eccentricity prior and **(c)** projection and line-of-sight effects. It is computed on the pinned El-Badry, Rix & Heintz (2021)
 catalogue (Zenodo 4435257) under both the Chae 2023 and the Banik et al. 2024 sample conventions. A supplementary cut-by-cut bridge between the two
 conventions, relevant to systematic (e), is included.
 
@@ -12,8 +12,9 @@ gravity**.
 * Follow-up on the v~-uncertainty cut (noise vs selection): [RESULTS_noise.md](RESULTS_noise.md)
 * Systematic (a), hidden inner companions (data proxies + calibrated forward model): [RESULTS_companions.md](RESULTS_companions.md)
 * Systematic (b), the eccentricity prior (sensitivity, camps' priors, psi-angle measurement): [RESULTS_ecc.md](RESULTS_ecc.md)
+* Systematic (c), projection and line-of-sight effects (exact geometry, data-side RV correction, forward model): [RESULTS_perspective.md](RESULTS_perspective.md)
 * Figures: `results/fig1_budget.png`, `results/fig2_vtilde_low_bin.png`, `results/fig3_bridge.png`,
-  `results/fig4_sigma_cut_noise.png`, `results/fig5_companions.png` and `results/fig6_eccentricity.png`
+  `results/fig4_sigma_cut_noise.png`, `results/fig5_companions.png`, `results/fig6_eccentricity.png` and `results/fig7_perspective.png`
 
 ## Setup
 
@@ -21,6 +22,6 @@ gravity**.
    https://doi.org/10.5281/zenodo.4435257 into `data/`.
 2. `pip install -r requirements-lock.txt` (Python 3.12).
 3. Run the scripts in the order listed under "Reproduce" in RESULTS.md, then RESULTS_noise.md,
-   RESULTS_companions.md and RESULTS_ecc.md. `prep.py` refuses to run if the md5 checksums differ from Zenodo's.
+   RESULTS_companions.md, RESULTS_ecc.md and RESULTS_perspective.md. `prep.py` refuses to run if the md5 checksums differ from Zenodo's.
 
 Catalogue: CC BY 4.0 (El-Badry, Rix & Heintz 2021, MNRAS 506, 2269).
