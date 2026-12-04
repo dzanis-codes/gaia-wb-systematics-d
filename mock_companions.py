@@ -155,10 +155,12 @@ def companions(m_h, MG_h, d_pc, sep_au, G_h, sig_ep, cfg, rng):
 
 
 # ---------------------------------------------------------------- template
-def template():
+def template(sel=None):
+    """sel: optional boolean mask over the catalogue replacing the Chae-like (R < 0.01) template sample (used by
+    cuts_mock.py); the RUWE core, sigma_mu(G) curve and RUWE targets are always measured on the Chae-like sample."""
     df = load("real")
     A = select_chae(df) & (df.R_chance_align.values < 0.01)
-    k = A & (df.log_gN.values > BINS_EXT[0]) & (df.log_gN.values < BINS_EXT[1]) & (df.M_tot.values < 3.0)
+    k = (A if sel is None else sel) & (df.log_gN.values > BINS_EXT[0]) & (df.log_gN.values < BINS_EXT[1]) & (df.M_tot.values < 3.0)
     cols = ["s_au", "d_bar", "M1", "M2", "MG1", "MG2", "phot_g_mean_mag1", "phot_g_mean_mag2", "pmra_error1", "pmra_error2",
             "pmdec_error1", "pmdec_error2", "pairdistance", "log_gN"]
     t = pd.DataFrame({c: np.asarray(df[c].values[k], dtype=np.float64) for c in cols})     # native byte order

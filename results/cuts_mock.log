@@ -1,0 +1,47 @@
+template 41344 pairs (Chae-like base 40879 with R<0.01)
+[38s] realization 4/32
+[71s] realization 8/32
+[104s] realization 12/32
+[139s] realization 16/32
+[173s] realization 20/32
+[206s] realization 24/32
+[239s] realization 28/32
+[274s] realization 32/32
++d<175           newton -0.0036  +comp -0.0038  +comp+proj -0.0014  +proj -0.0014  full x1.3 -0.0014
++d<150           newton -0.0090  +comp -0.0093  +comp+proj -0.0043  +proj -0.0036  full x1.3 -0.0044
++d<125           newton -0.0141  +comp -0.0121  +comp+proj -0.0024  +proj -0.0028  full x1.3 -0.0026
++d<100           newton -0.0159  +comp -0.0139  +comp+proj -0.0003  +proj +0.0015  full x1.3 +0.0001
++G<18            newton -0.0035  +comp -0.0039  +comp+proj -0.0030  +proj -0.0025  full x1.3 -0.0014
++G<17            newton -0.0104  +comp -0.0105  +comp+proj -0.0080  +proj -0.0083  full x1.3 -0.0077
++G<16            newton -0.0190  +comp -0.0187  +comp+proj -0.0153  +proj -0.0164  full x1.3 -0.0167
++G<15            newton -0.0253  +comp -0.0249  +comp+proj -0.0207  +proj -0.0210  full x1.3 -0.0226
++G<14            newton -0.0256  +comp -0.0254  +comp+proj -0.0224  +proj -0.0216  full x1.3 -0.0243
++G<13            newton -0.0288  +comp -0.0276  +comp+proj -0.0279  +proj -0.0246  full x1.3 -0.0305
++ruwe<2.0        newton +0.0000  +comp +0.0014  +comp+proj +0.0017  +proj +0.0000  full x1.3 +0.0016
++ruwe<1.4        newton +0.0001  +comp +0.0024  +comp+proj +0.0027  +proj +0.0000  full x1.3 +0.0027
++ruwe<1.2        newton -0.0000  +comp +0.0026  +comp+proj +0.0036  +proj -0.0000  full x1.3 +0.0034
++ruwe<1.1        newton +0.0012  +comp +0.0043  +comp+proj +0.0052  +proj +0.0009  full x1.3 +0.0048
++uwe             newton -0.0000  +comp +0.0007  +comp+proj +0.0012  +proj +0.0000  full x1.3 +0.0010
++RV              newton -0.0113  +comp -0.0128  +comp+proj -0.0105  +proj -0.0103  full x1.3 -0.0114
++RV both         newton -0.0276  +comp -0.0237  +comp+proj -0.0220  +proj -0.0240  full x1.3 -0.0244
++|b|>15          newton +0.0008  +comp -0.0002  +comp+proj +0.0009  +proj +0.0015  full x1.3 +0.0011
++ipd<=2          newton +0.0002  +comp +0.0001  +comp+proj +0.0004  +proj +0.0004  full x1.3 +0.0004
++s>2kau          newton +0.0012  +comp +0.0006  +comp+proj +0.0002  +proj +0.0009  full x1.3 +0.0006
++M_tot           newton -0.0022  +comp -0.0019  +comp+proj -0.0019  +proj -0.0017  full x1.3 -0.0014
++sig_vt<0.2      newton -0.0196  +comp -0.0188  +comp+proj -0.0161  +proj -0.0175  full x1.3 -0.0183
++sig_vt          newton -0.0227  +comp -0.0219  +comp+proj -0.0188  +proj -0.0199  full x1.3 -0.0228
++sig_vt<0.05     newton -0.0262  +comp -0.0236  +comp+proj -0.0189  +proj -0.0206  full x1.3 -0.0226
+path: drop R<0.01                        newton +0.0020  +comp +0.0017  +comp+proj +0.0018  +proj +0.0022  full x1.3 +0.0020
+path: add |b|>15                         newton +0.0003  +comp -0.0002  +comp+proj +0.0009  +proj +0.0015  full x1.3 +0.0013
+path: add G<17                           newton -0.0115  +comp -0.0105  +comp+proj -0.0088  +proj -0.0091  full x1.3 -0.0086
+path: add uwe                            newton -0.0002  +comp +0.0006  +comp+proj +0.0018  +proj -0.0001  full x1.3 +0.0014
+path: add ipd<=2                         newton -0.0003  +comp -0.0007  +comp+proj -0.0004  +proj -0.0001  full x1.3 -0.0001
+path: add RV                             newton -0.0046  +comp -0.0057  +comp+proj -0.0044  +proj -0.0037  full x1.3 -0.0060
+path: add sig_vt                         newton -0.0069  +comp -0.0073  +comp+proj -0.0091  +proj -0.0084  full x1.3 -0.0130
+path: add M_tot                          newton +0.0000  +comp +0.0000  +comp+proj +0.0000  +proj +0.0000  full x1.3 +0.0000
+path: add s>2kau                         newton -0.0003  +comp -0.0003  +comp+proj -0.0010  +proj -0.0004  full x1.3 -0.0006
+path: drop PMrel                         newton -0.0004  +comp -0.0004  +comp+proj -0.0011  +proj -0.0014  full x1.3 -0.0014
+path: drop dcons                         newton +0.0000  +comp -0.0000  +comp+proj -0.0001  +proj -0.0000  full x1.3 +0.0000
+path: drop MG4-14                        newton -0.0000  +comp -0.0001  +comp+proj +0.0007  +proj -0.0001  full x1.3 +0.0011
+path: replace d<200 by plx>4             newton +0.0013  +comp +0.0013  +comp+proj -0.0013  +proj -0.0013  full x1.3 -0.0014
+path total {'newton': -0.0206, '+comp': -0.0217, '+comp+proj': -0.0212, '+proj': -0.0209, 'full x1.3': -0.0252}

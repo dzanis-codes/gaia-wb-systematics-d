@@ -1,0 +1,39 @@
+base dmed +0.0327  N low/mid 3111/10637
++d<175           change -0.0040+-0.0040  dlog low -0.0081 mid -0.0041  kept low/mid 0.76/0.74
++d<150           change -0.0089+-0.0066  dlog low -0.0197 mid -0.0108  kept low/mid 0.52/0.51
++d<125           change -0.0211+-0.0100  dlog low -0.0349 mid -0.0138  kept low/mid 0.32/0.32
++d<100           change -0.0095+-0.0152  dlog low -0.0349 mid -0.0254  kept low/mid 0.17/0.17
++G<18            change -0.0040+-0.0025  dlog low -0.0097 mid -0.0057  kept low/mid 0.91/0.89
++G<17            change -0.0048+-0.0047  dlog low -0.0159 mid -0.0112  kept low/mid 0.72/0.69
++G<16            change -0.0123+-0.0067  dlog low -0.0239 mid -0.0117  kept low/mid 0.46/0.45
++G<15            change -0.0213+-0.0098  dlog low -0.0326 mid -0.0113  kept low/mid 0.25/0.26
++G<14            change -0.0282+-0.0170  dlog low -0.0397 mid -0.0115  kept low/mid 0.13/0.14
++G<13            change -0.0134+-0.0239  dlog low -0.0280 mid -0.0146  kept low/mid 0.07/0.08
++ruwe<2.0        change +0.0010+-0.0022  dlog low -0.0073 mid -0.0084  kept low/mid 0.95/0.93
++ruwe<1.4        change +0.0026+-0.0029  dlog low -0.0114 mid -0.0141  kept low/mid 0.90/0.88
++ruwe<1.2        change +0.0048+-0.0041  dlog low -0.0132 mid -0.0180  kept low/mid 0.81/0.79
++ruwe<1.1        change +0.0098+-0.0055  dlog low -0.0109 mid -0.0206  kept low/mid 0.63/0.59
++uwe             change -0.0006+-0.0017  dlog low -0.0054 mid -0.0048  kept low/mid 0.97/0.96
++RV              change -0.0093+-0.0085  dlog low -0.0230 mid -0.0136  kept low/mid 0.44/0.46
++RV both         change +0.0002+-0.0250  dlog low -0.0280 mid -0.0282  kept low/mid 0.07/0.07
++|b|>15          change -0.0016+-0.0037  dlog low -0.0020 mid -0.0005  kept low/mid 0.74/0.73
++ipd<=2          change -0.0004+-0.0017  dlog low -0.0048 mid -0.0043  kept low/mid 0.96/0.95
++s>2kau          change +0.0036+-0.0026  dlog low +0.0000 mid -0.0036  kept low/mid 1.00/0.62
++M_tot           change -0.0025+-0.0021  dlog low -0.0061 mid -0.0035  kept low/mid 0.94/0.93
++sig_vt<0.2      change -0.0193+-0.0049  dlog low -0.0283 mid -0.0089  kept low/mid 0.68/0.88
++sig_vt          change -0.0244+-0.0084  dlog low -0.0397 mid -0.0153  kept low/mid 0.40/0.67
++sig_vt<0.05     change -0.0353+-0.0119  dlog low -0.0596 mid -0.0243  kept low/mid 0.17/0.40
+path: drop R<0.01                        +0.0002+-0.0012
+path: add |b|>15                         -0.0017+-0.0038
+path: add G<17                           -0.0017+-0.0055
+path: add uwe                            -0.0007+-0.0027
+path: add ipd<=2                         -0.0009+-0.0025
+path: add RV                             -0.0023+-0.0095
+path: add sig_vt                         -0.0193+-0.0076
+path: add M_tot                          +0.0000+-0.0000
+path: add s>2kau                         -0.0033+-0.0038
+path: drop PMrel                         +0.0050+-0.0055
+path: drop dcons                         -0.0002+-0.0006
+path: drop MG4-14                        +0.0030+-0.0066
+path: replace d<200 by plx>4             -0.0018+-0.0060
+path total {'change': -0.0236320729614498, 'err': 0.010697475541902668}
