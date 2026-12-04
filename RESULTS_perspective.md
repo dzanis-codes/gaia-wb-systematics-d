@@ -152,7 +152,10 @@ that one cell.
     (up to 0.2 in v~). Its main analysis assigns both stars the same distance.
 * **Chae 2023**: the data's relative proper motions are not corrected for the systemic RV (Eqs. 3–4). His Newtonian
   mock places the two stars at different distances, from each orbit's line-of-sight displacement (Sec. III.4, Eqs. 16
-  and 19), i.e. it includes the line-of-sight term.
+  and 19). **Correction (see [RESULTS_camps.md](RESULTS_camps.md)):** in his Eq. 19 the systemic proper motion is one
+  constant for both stars and only the orbital velocity is divided by each star's distance. The mock therefore does
+  not contain the line-of-sight term on the systemic motion (~μ Δz/d) that this finding sizes; the earlier wording
+  "it includes the line-of-sight term" was wrong.
 * **Cookson et al. 2026** (arXiv:2602.24035) state in their abstract that improper treatment of projection effects can
   mimic MOND-like signals. Its sign here agrees: these effects raise the low bin only.
 

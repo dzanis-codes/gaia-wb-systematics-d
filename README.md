@@ -16,6 +16,7 @@ other gravity law is computed, so they are not a test between laws.
 * Systematic (c), projection and line-of-sight effects (exact geometry, data-side RV correction, forward model): [RESULTS_perspective.md](RESULTS_perspective.md)
 * Systematic (e), sample cuts (threshold scans and the Chae-like -> Banik-like path, data vs. the expected selection effect): [RESULTS_cuts.md](RESULTS_cuts.md)
 * Combined budget (all systematics in one forward model; offset of the data from the Newtonian template per sample convention and template choice, no test between gravity laws): [RESULTS_budget.md](RESULTS_budget.md)
+* Which ingredients each camp's Newtonian template contains (from the papers' text) and offsets of camp-matched templates: [RESULTS_camps.md](RESULTS_camps.md)
 * Figures: `results/fig1_budget.png`, `results/fig2_vtilde_low_bin.png`, `results/fig3_bridge.png`,
   `results/fig4_sigma_cut_noise.png`, `results/fig5_companions.png`, `results/fig6_eccentricity.png`, `results/fig7_perspective.png`, `results/fig8_cuts.png` and `results/fig9_budget.png`
 
